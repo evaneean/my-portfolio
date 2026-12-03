@@ -19,6 +19,8 @@ function App() {
 
       <p>I’m learning React in {currentYear}.</p>
 
+      <p> My favorite color is {favoriteColor}</p>
+
       <p>This is my first React component!</p>
 
      <h2>A list of the things I'm interested in learning about in React are:</h2> 
