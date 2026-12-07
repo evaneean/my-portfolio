@@ -1,5 +1,8 @@
 import './App.css'
 import logo from './assets/hero.png'
+import Header from './components/Header.jsx'
+import Footer from './components/Footer.jsx'
+import Food from './components/Food.jsx'
 
 function App() {
 
@@ -12,8 +15,9 @@ function App() {
   return (
 
     <div>
+      <Header />
 
-      <h1>Hello, React!</h1>
+      <h1>Hello</h1>
 
       <h2>My name is {yourName}</h2>
 
@@ -29,8 +33,9 @@ function App() {
   <li>In browser websites</li>
   <li>Javascript supplements</li>
 </ul>
-
+<Food />
 <img src={logo} alt="React Logo" />
+<Footer />
     </div>
 
   );
