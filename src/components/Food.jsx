@@ -16,3 +16,4 @@ function Food() {
         </div>
     )
 }
+export default Food;
